@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TomatoCare AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='upload.js') }}" defer></script>
+</head>
+<body>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="{{ url_for('home') }}" class="logo">🍃 TomatoCare <span>AI</span></a>
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+    <main>
+        <section class="hero" id="analyze">
+            <div class="hero-content">
+                <h1>Healthy Plants.<br><span>Better Harvest.</span></h1>
+                <p>Analyze a photograph of a tomato leaf with MobileNetV2. Predictions support learning and require expert confirmation for diagnosis.</p>
+            </div>
+            <div class="upload-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Analyze a Tomato Leaf</h2>
+                        <p>Photograph one leaf in good light, with symptoms in focus.</p>
+                    </div>
+                </div>
+                <form id="upload-form" action="{{ url_for('predict') }}" method="post" enctype="multipart/form-data">
+                    <div class="upload-area" id="drop-zone">
+                        <div class="upload-icon" aria-hidden="true">↑</div>
+                        <p id="upload-formats">Drop one JPEG or PNG here, or choose a photo.</p>
+                        <div class="upload-controls">
+                            <label for="gallery">Upload from Gallery</label>
+                            <input id="gallery" name="image" type="file" accept="image/jpeg,image/png" aria-describedby="upload-formats">
+                            <label for="camera">Take a Photo</label>
+                            <input id="camera" name="image" type="file" accept="image/jpeg,image/png" capture="environment" aria-describedby="upload-formats">
+                        </div>
+                        <img id="preview" alt="Selected photo preview" hidden>
+                    </div>
+                    <button type="submit" id="submit-image">Analyze Image</button>
+                    <p id="upload-status" role="status"></p>
+                    {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+                </form>
+            </div>
+        </section>
+
+        {% if result %}
+        <section class="result-section" id="result" tabindex="-1" aria-labelledby="result-heading">
+            {% if result.rejected %}
+            <div class="result uncertain">
+                <h2 id="result-heading">Unknown or uncertain image</h2>
+                <p>Uncertain prediction — the image may be outside the model's supported categories or the confidence may be insufficient.</p>
+                <p>Try a clear photo of one tomato leaf in even daylight. Keep the leaf in focus and use a plain background where possible.</p>
+            </div>
+            {% else %}
+            <div class="result">
+                <h2 id="result-heading">Prediction Result</h2>
+                <p class="disease-name">{{ profile.display_name }}</p>
+                <div class="result-row">
+                    <span>Prediction Confidence</span>
+                    <strong>{{ '%.2f'|format(100 * result.best.confidence) }}%</strong>
+                </div>
+                <div class="confidence-bar" aria-hidden="true">
+                    <div style="width: {{ 100 * result.best.confidence }}%"></div>
+                </div>
+                <p class="result-note">Confidence is a model score. Even a high score can be wrong or come from an unsupported image.</p>
+                <div class="analysis-images">
+                    <figure class="analysis-image">
+                        <h3>Original Image</h3>
+                        <img src="{{ original_url }}" alt="Uploaded tomato leaf photo">
+                    </figure>
+                    <figure class="analysis-image">
+                        <h3>Grad-CAM Heatmap</h3>
+                        {% if explanation_url %}
+                        <img src="{{ explanation_url }}" alt="Grad-CAM overlay on the model input">
+                        <figcaption>Highlights areas that influenced the prediction.</figcaption>
+                        {% else %}
+                        <p>Visual explanation is temporarily unavailable.</p>
+                        {% endif %}
+                    </figure>
+                </div>
+                <details open>
+                    <summary>Top-3 Predictions</summary>
+                    <ol class="top-predictions">
+                    {% for item in result.top %}
+                        <li><span>{{ profiles[item.label].display_name }}</span><strong>{{ '%.2f'|format(100 * item.confidence) }}%</strong></li>
+                    {% endfor %}
+                    </ol>
+                </details>
+                <details open>
+                    <summary>{{ 'Plant Care Information' if result.best.label == 'healthy' else 'Disease Information' }}</summary>
+                    <p>{{ profile.description }}</p>
+                    <dl class="profile">
+                        <dt>Agent</dt><dd>{{ profile.agent }}</dd>
+                        <dt>Symptoms</dt><dd>{{ profile.symptoms }}</dd>
+                        <dt>Causes</dt><dd>{{ profile.causes }}</dd>
+                        <dt>Favorable Conditions</dt><dd>{{ profile.favorable_conditions }}</dd>
+                        <dt>Prevention</dt><dd>{{ profile.prevention }}</dd>
+                        <dt>{{ 'Plant Care' if result.best.label == 'healthy' else 'Disease Management' }}</dt><dd>{{ profile.management }}</dd>
+                        <dt>General Advice</dt><dd>{{ profile.general_advice }}</dd>
+                    </dl>
+                    <p class="result-note">This information is educational. Ask an agricultural adviser to confirm a diagnosis.</p>
+                </details>
+            </div>
+            {% endif %}
+            {% if rule and rule.calibration_status == 'experimental_unvalidated' %}
+            <p class="result-note">Experimental rejection is on. It can accept unsupported images or reject tomato leaves.</p>
+            {% elif not rule %}
+            <p class="result-note">Rejection is off. An unsupported image can receive a prediction.</p>
+            {% endif %}
+            <a class="again" href="{{ url_for('home') }}#analyze">Analyze Another Image</a>
+        </section>
+        {% endif %}
+
+        <section class="stats" aria-label="Model information">
+            <div class="stat-card"><h2>{{ num_classes }}</h2><p>Supported Categories</p></div>
+            <div class="stat-card"><h2>MobileNetV2</h2><p>{{ model_info.training }}</p></div>
+            <div class="stat-card"><h2>Grad-CAM</h2><p>Visual Explanation</p></div>
+        </section>
+
+        <section class="section" id="how-it-works">
+            <div class="section-heading"><h2>How It Works</h2></div>
+            <div class="info-grid">
+                <div class="info-card"><h3>Upload a Photo</h3><p>Choose a clear, well-lit image of one tomato leaf.</p></div>
+                <div class="info-card"><h3>Analyze the Leaf</h3><p>MobileNetV2 scores the supported categories. {% if rule %}Experimental rejection is on.{% else %}Rejection is off. Images outside the supported categories can still receive a prediction.{% endif %}</p></div>
+                <div class="info-card"><h3>Review the Result</h3><p>Top-3 predictions and plant care information are available for results shown by the model.</p></div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>About the Project</h2>
+            <p>TomatoCare AI is a Master’s project at the Faculty of Sciences Semlalia, Marrakech, supervised by Prof. Hajar MOUSANNIF.</p>
+            <p>
+                Internal Test Accuracy
+                <strong>{{ '%.2f'|format(100 * model_info.accuracy) }}%</strong>
+                {% if model_info.macro_f1 is not none %}
+                · Macro F1-score <strong>{{ '%.2f'|format(100 * model_info.macro_f1) }}%</strong>
+                {% endif %}
+            </p>
+            <p>These scores are from the locked internal test. Performance on the external benchmark was limited.</p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-logo">TomatoCare <span>AI</span></div>
+        <p class="creators">Anas BOUZBOUZ and Amine AIT SALEH</p>
+    </footer>
+</body>
+</html>

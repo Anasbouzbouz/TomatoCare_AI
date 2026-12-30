@@ -1,0 +1,12 @@
+reference,Bacterial_spot,Early_blight,Late_blight,Leaf_Mold,Septoria_leaf_spot,Spider_mites Two-spotted_spider_mite,Target_Spot,Tomato_Yellow_Leaf_Curl_Virus,Tomato_mosaic_virus,healthy,powdery_mildew
+Bacterial_spot,217,3,4,2,12,0,0,0,1,1,0
+Early_blight,11,78,22,1,7,2,6,0,0,3,0
+Late_blight,3,2,214,5,5,0,1,0,0,6,0
+Leaf_Mold,7,1,6,95,5,2,2,0,0,2,0
+Septoria_leaf_spot,13,2,2,0,200,0,4,1,2,3,0
+Spider_mites Two-spotted_spider_mite,0,0,0,0,0,146,15,0,0,7,0
+Target_Spot,3,1,0,0,3,3,122,0,0,9,0
+Tomato_Yellow_Leaf_Curl_Virus,3,0,1,3,0,0,0,244,0,2,0
+Tomato_mosaic_virus,0,1,0,2,2,0,0,0,44,0,0
+healthy,1,0,0,1,1,0,0,0,3,181,0
+powdery_mildew,1,1,2,1,5,0,0,0,0,0,6

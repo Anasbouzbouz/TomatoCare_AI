@@ -1,0 +1,62 @@
+{
+  "phase": "fine_tuning",
+  "critere": "validation_loss",
+  "candidats": {
+    "feature_extraction": {
+      "signature": {
+        "phase": {
+          "name": "feature_extraction",
+          "filename": "tomato_feature_extraction.keras",
+          "epochs": 10,
+          "learning_rate": 0.0001,
+          "patience": 3
+        },
+        "batch_size": 32,
+        "seed": 42,
+        "manifest_sha256": "5c73736c8a8c9a2bddf3d02b0db7a1c29d808d18d862139b3cf2f9b881e90ac2",
+        "classes_sha256": "be38e7791fe62d97c9b86a98bbae217cbace87d3a7bcb5f4d60171b39ce952d5"
+      },
+      "parametres": {
+        "total": 2423371,
+        "entrainables": 165387,
+        "geles": 2257984
+      },
+      "validation": {
+        "accuracy": 0.8058856725692749,
+        "loss": 0.560571551322937
+      },
+      "epoques_journalisees": 10,
+      "arret": "maximum_epoques_atteint",
+      "modele_sha256": "695c8aab4dc3e955dce377b537554d9db91ffbc6a954f6f3ae444f67816ebbee"
+    },
+    "fine_tuning": {
+      "signature": {
+        "phase": {
+          "name": "fine_tuning",
+          "filename": "tomato_finetuned.keras",
+          "epochs": 15,
+          "learning_rate": 1e-05,
+          "patience": 4
+        },
+        "batch_size": 32,
+        "seed": 42,
+        "manifest_sha256": "5c73736c8a8c9a2bddf3d02b0db7a1c29d808d18d862139b3cf2f9b881e90ac2",
+        "classes_sha256": "be38e7791fe62d97c9b86a98bbae217cbace87d3a7bcb5f4d60171b39ce952d5",
+        "checkpoint_tete_sha256": "695c8aab4dc3e955dce377b537554d9db91ffbc6a954f6f3ae444f67816ebbee"
+      },
+      "parametres": {
+        "total": 2423371,
+        "entrainables": 1360267,
+        "geles": 1063104
+      },
+      "validation": {
+        "accuracy": 0.8800226449966431,
+        "loss": 0.35386011004447937
+      },
+      "epoques_journalisees": 15,
+      "arret": "maximum_epoques_atteint",
+      "modele_sha256": "602b0abc50ac4c3ac19e1966ac5f8aec845b5f5aeb01dd5e2dbded625127638c"
+    }
+  },
+  "modele_sha256": "602b0abc50ac4c3ac19e1966ac5f8aec845b5f5aeb01dd5e2dbded625127638c"
+}

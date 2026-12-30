@@ -1,0 +1,11 @@
+{
+  "training": "Transfer Learning + Fine-tuning",
+  "accuracy": 0.8754951895868704,
+  "macro_f1": 0.8371534457369708,
+  "model_sha256": "602b0abc50ac4c3ac19e1966ac5f8aec845b5f5aeb01dd5e2dbded625127638c",
+  "class_names_sha256": "be38e7791fe62d97c9b86a98bbae217cbace87d3a7bcb5f4d60171b39ce952d5",
+  "ood_thresholds": {
+    "normalized_entropy": 0.41943264642135514,
+    "msp": 0.4440183639526367
+  }
+}

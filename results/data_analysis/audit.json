@@ -1,0 +1,52 @@
+{
+  "images": 32535,
+  "valides": 32534,
+  "retenues": 17675,
+  "exclusions": 14860,
+  "exclusions_et_statuts": {
+    "related_variant": 13781,
+    "unique": 12486,
+    "representative": 5189,
+    "exact_copy": 1041,
+    "label_conflict": 35,
+    "out_of_limit": 2,
+    "invalid": 1
+  },
+  "groupes_retenus": 16588,
+  "groupes_tous": 16599,
+  "fichiers_en_groupes_sha256_identiques": 2164,
+  "groupes_sha256_identiques": 1082,
+  "groupes_sha256_interclasses": 3,
+  "liens_rf_prudents": 805,
+  "candidats_phash_dhash": 4117,
+  "liens_perceptuels_forts": 2996,
+  "liens_perceptuels_prudents": 465,
+  "signaux_faibles_groupes": 656,
+  "liens_perceptuels_forts_interclasses": 16,
+  "noms_origine_historiques_partages": 2144,
+  "anciens_lots": {
+    "train": 25851,
+    "validation": 3342,
+    "test": 3342
+  },
+  "nouveaux_lots": {
+    "train": 14141,
+    "validation": 1767,
+    "test": 1767
+  },
+  "graine": 42,
+  "variantes_nommees_retenues": {},
+  "groupes_partages": 0,
+  "sha256_partages": 0,
+  "liens_admis_partages": 0,
+  "phash_max": 7,
+  "dhash_max": 11,
+  "rmse_lien_fort": 0.15,
+  "rmse_groupement": 0.33,
+  "planches": [
+    "revue_paires_1.png",
+    "revue_paires_2.png",
+    "revue_paires_3.png"
+  ],
+  "duree_secondes": 196.03
+}

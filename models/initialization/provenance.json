@@ -1,0 +1,6 @@
+{
+  "source": "Cache Keras MobileNetV2 ImageNet",
+  "source_url": "https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5",
+  "sha256": "f8aff69536bd77a692c594f559c798c19bf7f3f36668fc9fa00b21c6aab4797c",
+  "role": "Initialisation du backbone pour un nouvel entrainement"
+}

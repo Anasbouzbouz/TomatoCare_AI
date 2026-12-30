@@ -1,0 +1,126 @@
+{
+  "configuration_proposee": {
+    "method": "normalized_entropy",
+    "threshold": 0.41943264642135514,
+    "calibration_status": "experimental_unvalidated",
+    "model_version": "mobilenetv2-v3-602b0abc50ac",
+    "calibration_data_source": "TomatoCare externe V2, lot de calibration partagé de 67 photos",
+    "calibration_date": "2026-12-13"
+  },
+  "entrainement_sha256": "602b0abc50ac4c3ac19e1966ac5f8aec845b5f5aeb01dd5e2dbded625127638c",
+  "prototypes_sha256": {
+    "prototypes_cosinus.npy": "cb07be06e9ce58ce98cb2ecd9008cd59f8ae13e2927461727bb50921357a6d39",
+    "prototypes_train.csv": "58c3b89219ba0b41f2fd918a8288bacc2bb3589da641da0de463d935357c35b9"
+  },
+  "entree_sha256": {
+    "metadata.csv": "e411f9ae2d756f133b8199b37fe5d6c242a3d30b757b97d73357942a78cb59a7",
+    "provenance.csv": "463ba38ffbd3f5c14db0d2d4873eee17d2f9714ad04cd6899efa36cf5fa29bad",
+    "controle_collecte.csv": "f3e9cae28dcda859878a282900460a128503911d2bc272c5b628f09c6a3fb60b"
+  },
+  "calibration_support": 67,
+  "couverture_id_cible": 0.8,
+  "selection": {
+    "methode": "normalized_entropy",
+    "seuil": 0.41943264642135514,
+    "id_total": 18,
+    "ood_total": 49,
+    "id_acceptes": 15,
+    "id_rejetes": 3,
+    "ood_acceptes": 24,
+    "ood_rejetes": 25,
+    "acceptes": 39,
+    "rejetes": 28,
+    "couverture_id": 0.8333333333333334,
+    "faux_rejet_id": 0.16666666666666666,
+    "rejet_ood": 0.5102040816326531,
+    "fausse_acceptation_ood": 0.4897959183673469,
+    "couverture_globale": 0.582089552238806,
+    "admissible": true
+  },
+  "optimum_par_methode": [
+    {
+      "methode": "cosine_train_centroids",
+      "seuil": 0.7909897565841675,
+      "id_total": 18,
+      "ood_total": 49,
+      "id_acceptes": 15,
+      "id_rejetes": 3,
+      "ood_acceptes": 18,
+      "ood_rejetes": 31,
+      "acceptes": 33,
+      "rejetes": 34,
+      "couverture_id": 0.8333333333333334,
+      "faux_rejet_id": 0.16666666666666666,
+      "rejet_ood": 0.6326530612244898,
+      "fausse_acceptation_ood": 0.3673469387755102,
+      "couverture_globale": 0.4925373134328358,
+      "admissible": true
+    },
+    {
+      "methode": "normalized_entropy",
+      "seuil": 0.41943264642135514,
+      "id_total": 18,
+      "ood_total": 49,
+      "id_acceptes": 15,
+      "id_rejetes": 3,
+      "ood_acceptes": 24,
+      "ood_rejetes": 25,
+      "acceptes": 39,
+      "rejetes": 28,
+      "couverture_id": 0.8333333333333334,
+      "faux_rejet_id": 0.16666666666666666,
+      "rejet_ood": 0.5102040816326531,
+      "fausse_acceptation_ood": 0.4897959183673469,
+      "couverture_globale": 0.582089552238806,
+      "admissible": true
+    },
+    {
+      "methode": "msp",
+      "seuil": 0.4440183639526367,
+      "id_total": 18,
+      "ood_total": 49,
+      "id_acceptes": 16,
+      "id_rejetes": 2,
+      "ood_acceptes": 27,
+      "ood_rejetes": 22,
+      "acceptes": 43,
+      "rejetes": 24,
+      "couverture_id": 0.8888888888888888,
+      "faux_rejet_id": 0.1111111111111111,
+      "rejet_ood": 0.4489795918367347,
+      "fausse_acceptation_ood": 0.5510204081632653,
+      "couverture_globale": 0.6417910447761194,
+      "admissible": true
+    }
+  ],
+  "egalites_msp_entropie": [
+    {
+      "methode": "normalized_entropy",
+      "seuil": 0.41943264642135514
+    }
+  ],
+  "discrimination_utile_en_calibration": true,
+  "provenance": [
+    "Mendeley Data",
+    "iNaturalist",
+    "Open Images"
+  ],
+  "comparaison_msp_070": {
+    "id_total": 18,
+    "ood_total": 49,
+    "id_acceptes": 5,
+    "id_rejetes": 13,
+    "ood_acceptes": 12,
+    "ood_rejetes": 37,
+    "acceptes": 17,
+    "rejetes": 50,
+    "couverture_id": 0.2777777777777778,
+    "faux_rejet_id": 0.7222222222222222,
+    "rejet_ood": 0.7551020408163265,
+    "fausse_acceptation_ood": 0.24489795918367346,
+    "couverture_globale": 0.2537313432835821
+  },
+  "critere": "Minimiser les acceptations OOD sous couverture ID de 80 %, maximiser la couverture ID en cas d’égalité, préférer MSP, puis prendre le seuil le plus élevé à effectifs égaux.",
+  "portee_cosinus": "Comparaison exploratoire avec des prototypes de groupes du train. Ce score ne fait pas partie des méthodes livrées à Flask.",
+  "limites": "Le benchmark était connu pendant le développement V3. Petits effectifs et changement de source entre calibration et test. Les diagnostics de maladie restent incertains."
+}

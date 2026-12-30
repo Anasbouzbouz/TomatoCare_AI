@@ -1,0 +1,220 @@
+{
+  "Bacterial_spot": {
+    "display_name": "Bacterial spot",
+    "french_name": "Tache bactérienne",
+    "agent": "Xanthomonas spp.",
+    "description": "A bacterial disease that can affect leaves and fruit.",
+    "symptoms": "Small dark leaf spots, sometimes water-soaked or surrounded by yellowing.",
+    "causes": "Contaminated plants and splash dispersal.",
+    "favorable_conditions": "Warm, wet weather and prolonged leaf wetness.",
+    "prevention": "Use healthy transplants and water at soil level.",
+    "management": "Avoid working among wet plants and monitor affected rows.",
+    "general_advice": "Other leaf spots look similar. Ask for confirmation if symptoms spread.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases"
+      }
+    ]
+  },
+  "Early_blight": {
+    "display_name": "Early blight",
+    "french_name": "Alternariose",
+    "agent": "Alternaria spp., including A. solani",
+    "description": "A fungal leaf disease often visible on older foliage first.",
+    "symptoms": "Brown spots with concentric rings and surrounding yellowing.",
+    "causes": "Fungi associated with affected plants and crop residue.",
+    "favorable_conditions": "Leaf wetness and moderate to warm temperatures.",
+    "prevention": "Use mulch, stake plants and irrigate at soil level.",
+    "management": "Improve air circulation, rotate crops and manage affected residues after harvest.",
+    "general_advice": "Check the lower foliage and document changes over time.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      }
+    ]
+  },
+  "Late_blight": {
+    "display_name": "Late blight",
+    "french_name": "Mildiou",
+    "agent": "Phytophthora infestans",
+    "description": "An oomycete disease that can progress quickly.",
+    "symptoms": "Water-soaked lesions that enlarge and darken, sometimes with pale growth underneath.",
+    "causes": "Introduction from infected plant material or nearby affected crops.",
+    "favorable_conditions": "Cool, damp weather and prolonged leaf wetness.",
+    "prevention": "Use healthy plants and avoid overhead irrigation when possible.",
+    "management": "Monitor nearby plants and consult an agricultural adviser promptly if symptoms spread quickly.",
+    "general_advice": "Photograph both leaf surfaces and document how quickly symptoms change.",
+    "sources": [
+      {
+        "title": "UC Integrated Pest Management",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/"
+      },
+      {
+        "title": "Cornell Cooperative Extension",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/managing-tomato-diseases-successfully/"
+      }
+    ]
+  },
+  "Leaf_Mold": {
+    "display_name": "Leaf mold",
+    "french_name": "Cladosporiose",
+    "agent": "Passalora fulva",
+    "description": "A fungal disease particularly relevant to tomatoes grown under cover.",
+    "symptoms": "Pale yellow areas on top of the leaf and olive-colored growth underneath.",
+    "causes": "Fungal infection associated with infected foliage or crop debris.",
+    "favorable_conditions": "High relative humidity and condensation under cover.",
+    "prevention": "Ventilate the growing area, space plants and irrigate at soil level.",
+    "management": "Inspect leaf undersides and address persistent humidity or condensation.",
+    "general_advice": "Discuss locally suitable resistant cultivars with an adviser.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold"
+      }
+    ]
+  },
+  "Septoria_leaf_spot": {
+    "display_name": "Septoria leaf spot",
+    "french_name": "Septoriose",
+    "agent": "Septoria lycopersici",
+    "description": "A fungal disease that commonly starts on lower leaves.",
+    "symptoms": "Many small round spots with pale centers and dark margins.",
+    "causes": "Infected crop debris and splashing water.",
+    "favorable_conditions": "Repeated leaf wetness, rain or overhead irrigation.",
+    "prevention": "Mulch and irrigate at soil level. Plan crop rotation.",
+    "management": "Manage affected residues and improve ventilation around the lower leaves.",
+    "general_advice": "Photograph the lower and upper foliage separately if symptoms progress.",
+    "sources": [
+      {
+        "title": "University of Maryland Extension",
+        "url": "https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes"
+      }
+    ]
+  },
+  "Spider_mites Two-spotted_spider_mite": {
+    "display_name": "Two-spotted spider mite damage",
+    "french_name": "Dégâts de tétranyque tisserand",
+    "agent": "Tetranychus urticae",
+    "description": "An arthropod feeding injury.",
+    "symptoms": "Fine pale stippling, bronzing and sometimes thin webbing.",
+    "causes": "Feeding by mites, often on the underside of leaves.",
+    "favorable_conditions": "Hot, dry conditions and plant water stress.",
+    "prevention": "Maintain even irrigation and scout leaf undersides during hot periods.",
+    "management": "Check suspected hotspots with a hand lens and seek local guidance on biological controls under cover.",
+    "general_advice": "Inspect neighboring plants before deciding on management.",
+    "sources": [
+      {
+        "title": "University of Connecticut IPM",
+        "url": "https://ipm.cahnr.uconn.edu/tomato-spider-mites/"
+      }
+    ]
+  },
+  "Target_Spot": {
+    "display_name": "Target spot",
+    "french_name": "Corynesporiose",
+    "agent": "Corynespora cassiicola",
+    "description": "A fungal leaf and fruit disease.",
+    "symptoms": "Small dark spots that may enlarge into lesions with concentric zones.",
+    "causes": "Fungal infection associated with infected host plants and residues.",
+    "favorable_conditions": "Warm, humid conditions and prolonged leaf wetness.",
+    "prevention": "Space plants to improve air circulation and limit leaf wetness.",
+    "management": "Inspect inner foliage and fruit, and ask for confirmation when symptoms persist.",
+    "general_advice": "This can resemble bacterial spot or early blight.",
+    "sources": [
+      {
+        "title": "University of Florida IFAS",
+        "url": "https://ask.ifas.ufl.edu/publication/pp351"
+      }
+    ]
+  },
+  "Tomato_Yellow_Leaf_Curl_Virus": {
+    "display_name": "Tomato yellow leaf curl",
+    "french_name": "Maladie des feuilles jaunes en cuillère",
+    "agent": "Tomato yellow leaf curl virus (TYLCV)",
+    "description": "A viral disease associated with whiteflies.",
+    "symptoms": "Yellowing and upward curling of young leaves, sometimes with stunting.",
+    "causes": "Spread by the whitefly Bemisia tabaci.",
+    "favorable_conditions": "Whitefly pressure and insufficient physical exclusion under cover.",
+    "prevention": "Use healthy transplants, locally suitable resistant cultivars and appropriate insect screening.",
+    "management": "Scout for whiteflies and seek confirmation if several plants show similar symptoms.",
+    "general_advice": "Leaf curl can also result from other conditions.",
+    "sources": [
+      {
+        "title": "INRA Maroc",
+        "url": "https://www.inra.org.ma/sites/default/files/Fiche%20technique%20tomate%20fr.pdf"
+      },
+      {
+        "title": "UC Integrated Pest Management",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+      }
+    ]
+  },
+  "Tomato_mosaic_virus": {
+    "display_name": "Tomato mosaic",
+    "french_name": "Mosaïque de la tomate",
+    "agent": "Tomato mosaic virus (ToMV)",
+    "description": "A viral disease with symptoms that vary across cultivars.",
+    "symptoms": "Light and dark mosaic patterns, distorted leaves or stunting.",
+    "causes": "Contaminated planting material and contact during routine handling.",
+    "favorable_conditions": "Spread risk increases when suspect plants and healthy plants share tools or handling.",
+    "prevention": "Use healthy planting material and maintain good hand and tool hygiene.",
+    "management": "Minimize handling of suspect plants and seek confirmation before making management decisions.",
+    "general_advice": "Similar symptoms occur with other viruses or plant stress.",
+    "sources": [
+      {
+        "title": "INRAE Ephytia",
+        "url": "https://ephytia.inrae.fr/fr/Contents/view/5292/Tomate-Ecologie-epidemiologie"
+      },
+      {
+        "title": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-viruses"
+      }
+    ]
+  },
+  "healthy": {
+    "display_name": "Healthy-looking leaf",
+    "french_name": "Feuille d’apparence saine",
+    "agent": "None indicated",
+    "description": "The image looks most like the healthy category.",
+    "symptoms": "No clear signs of the supported conditions in this prediction.",
+    "causes": "Not applicable.",
+    "favorable_conditions": "Growing conditions vary with the site and season.",
+    "prevention": "Maintain steady soil-level irrigation and good airflow.",
+    "management": "Check both leaf surfaces regularly and observe changes on the whole plant.",
+    "general_advice": "Seek advice if symptoms appear, persist or spread.",
+    "sources": [
+      {
+        "title": "INRA Maroc",
+        "url": "https://www.inra.org.ma/sites/default/files/Fiche%20technique%20tomate%20fr.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases"
+      }
+    ]
+  },
+  "powdery_mildew": {
+    "display_name": "Powdery mildew",
+    "french_name": "Oïdium",
+    "agent": "Leveillula taurica or other powdery mildew fungi",
+    "description": "A group of fungal diseases with symptoms that vary by agent.",
+    "symptoms": "Irregular yellow patches or pale powdery growth, depending on the fungus.",
+    "causes": "Fungal infection of foliage.",
+    "favorable_conditions": "Moderate temperatures and shaded sites can favor some forms.",
+    "prevention": "Maintain air circulation and avoid water stress.",
+    "management": "Inspect both leaf surfaces and track progression under cover.",
+    "general_advice": "Ask for confirmation when yellow patches persist or spread.",
+    "sources": [
+      {
+        "title": "UC Integrated Pest Management",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-tomato/"
+      },
+      {
+        "title": "American Phytopathological Society",
+        "url": "https://www.apsnet.org/edcenter/resources/commonnames/Pages/Tomato.aspx"
+      }
+    ]
+  }
+}

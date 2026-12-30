@@ -1,0 +1,139 @@
+{
+  "modele_sha256": "602b0abc50ac4c3ac19e1966ac5f8aec845b5f5aeb01dd5e2dbded625127638c",
+  "selection_sha256": "a655b0db89b60f6ac5ec11dd4788f10b3639cbb46ab6bb2b0f3adb5660e03647",
+  "manifeste_sha256": "5c73736c8a8c9a2bddf3d02b0db7a1c29d808d18d862139b3cf2f9b881e90ac2",
+  "phase_selectionnee": "fine_tuning",
+  "critere": "validation_loss",
+  "validation_phases": [
+    {
+      "phase": "feature_extraction",
+      "epoques": 10,
+      "meilleure_epoque": 10,
+      "perte_validation": 0.560571551322937,
+      "exactitude_validation": 0.8058856725692749,
+      "duree_secondes": 2382.1353,
+      "duree_epoque_mediane": 230.49259999999998,
+      "parametres_entrainables": 165387,
+      "ordre_arret": "maximum_epoques_atteint"
+    },
+    {
+      "phase": "fine_tuning",
+      "epoques": 15,
+      "meilleure_epoque": 12,
+      "perte_validation": 0.35386011004447937,
+      "exactitude_validation": 0.8800226449966431,
+      "duree_secondes": 4331.9699,
+      "duree_epoque_mediane": 266.3821,
+      "parametres_entrainables": 1360267,
+      "ordre_arret": "maximum_epoques_atteint"
+    }
+  ],
+  "test": {
+    "support": 1767,
+    "correctes": 1547,
+    "accuracy": 0.8754951895868704,
+    "loss": 0.3740977644920349,
+    "precision_macro": 0.8866451027127753,
+    "recall_macro": 0.8202969644288384,
+    "f1_macro": 0.8371534457369708,
+    "precision_ponderee": 0.8790449772852864,
+    "recall_pondere": 0.8754951895868704,
+    "f1_pondere": 0.8728786250579373,
+    "secondes_inference_avec_pipeline": 25.751776400007657,
+    "images_par_seconde": 68.61662560876673
+  },
+  "rapport_par_classe": {
+    "Bacterial_spot": {
+      "precision": 0.8378378378378378,
+      "recall": 0.9041666666666667,
+      "f1-score": 0.8697394789579158,
+      "support": 240.0
+    },
+    "Early_blight": {
+      "precision": 0.8764044943820225,
+      "recall": 0.6,
+      "f1-score": 0.7123287671232876,
+      "support": 130.0
+    },
+    "Late_blight": {
+      "precision": 0.852589641434263,
+      "recall": 0.9067796610169492,
+      "f1-score": 0.8788501026694046,
+      "support": 236.0
+    },
+    "Leaf_Mold": {
+      "precision": 0.8636363636363636,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.8260869565217391,
+      "support": 120.0
+    },
+    "Septoria_leaf_spot": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8810572687224669,
+      "f1-score": 0.8565310492505354,
+      "support": 227.0
+    },
+    "Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.954248366013072,
+      "recall": 0.8690476190476191,
+      "f1-score": 0.9096573208722741,
+      "support": 168.0
+    },
+    "Target_Spot": {
+      "precision": 0.8133333333333334,
+      "recall": 0.8652482269503546,
+      "f1-score": 0.8384879725085911,
+      "support": 141.0
+    },
+    "Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.9959183673469387,
+      "recall": 0.9644268774703557,
+      "f1-score": 0.9799196787148594,
+      "support": 253.0
+    },
+    "Tomato_mosaic_virus": {
+      "precision": 0.88,
+      "recall": 0.8979591836734694,
+      "f1-score": 0.8888888888888888,
+      "support": 49.0
+    },
+    "healthy": {
+      "precision": 0.8457943925233645,
+      "recall": 0.9679144385026738,
+      "f1-score": 0.9027431421446384,
+      "support": 187.0
+    },
+    "powdery_mildew": {
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1-score": 0.5454545454545454,
+      "support": 16.0
+    },
+    "accuracy": 0.8754951895868704,
+    "macro avg": {
+      "precision": 0.8866451027127753,
+      "recall": 0.8202969644288384,
+      "f1-score": 0.8371534457369708,
+      "support": 1767.0
+    },
+    "weighted avg": {
+      "precision": 0.8790449772852864,
+      "recall": 0.8754951895868704,
+      "f1-score": 0.8728786250579373,
+      "support": 1767.0
+    }
+  },
+  "classes": [
+    "Bacterial_spot",
+    "Early_blight",
+    "Late_blight",
+    "Leaf_Mold",
+    "Septoria_leaf_spot",
+    "Spider_mites Two-spotted_spider_mite",
+    "Target_Spot",
+    "Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato_mosaic_virus",
+    "healthy",
+    "powdery_mildew"
+  ]
+}
